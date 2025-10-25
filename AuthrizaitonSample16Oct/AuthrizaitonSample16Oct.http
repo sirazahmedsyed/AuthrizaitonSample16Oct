@@ -1,0 +1,6 @@
+@AuthrizaitonSample16Oct_HostAddress = http://localhost:5031
+
+GET {{AuthrizaitonSample16Oct_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
